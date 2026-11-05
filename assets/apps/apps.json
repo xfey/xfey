@@ -1,5 +1,13 @@
 [
   {
+    "slug": "wandeer",
+    "name": "Wandeer",
+    "tagline": "Spring is here —\nlet’s Wandeer.",
+    "date": "2026/11",
+    "description": "Spring is here — let’s Wandeer.",
+    "url": "https://apps.apple.com/us/app/wandeer/id6812362400"
+  },
+  {
     "slug": "coconet",
     "name": "Coconet",
     "tagline": "Share agent sessions.\nBuild together.",

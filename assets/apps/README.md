@@ -9,12 +9,12 @@ These PNGs form the clickable app gallery in the profile README.
 - `<slug>.png` and `<slug>-dark.png` contain the light and dark versions of each
   application tile.
 
-Each transparent tile is 444 × 450 px, displayed at 148 × 150 px. It shows only
+Each transparent tile is 402 × 450 px, displayed at 134 × 150 px. It shows only
 the original logo, a Helvetica Neue Medium name, and the release date beneath
 in Helvetica Neue Regular. Logos fit a 96 px area including their shadows.
 Font files are not included in the repository.
 
-All apps are shown, in centered groups of five in a wide README, with each row
+All apps are shown, in centered groups of six in a wide README, with each row
 sharing the same center line.
 Narrow layouts wrap naturally, with up to two columns at a typical
 phone width. Each app is independently clickable and
