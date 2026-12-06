@@ -1,5 +1,13 @@
 [
   {
+    "slug": "linkus",
+    "name": "LinkUs",
+    "tagline": "Let’s do something small\ntogether.",
+    "date": "2026/12",
+    "description": "Let’s do something small together.",
+    "url": "https://linkus.wandeer.world"
+  },
+  {
     "slug": "wandeer",
     "name": "Wandeer",
     "tagline": "Spring is here —\nlet’s Wandeer.",

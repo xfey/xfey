@@ -13,6 +13,7 @@ Each transparent tile is 402 × 450 px, displayed at 134 × 150 px. It shows onl
 the original logo, a Helvetica Neue Medium name, and the release date beneath
 in Helvetica Neue Regular. Logos fit a 96 px area including their shadows.
 Font files are not included in the repository.
+The LinkUs tile uses Arimo Medium/Regular at the same sizes.
 
 All apps are shown, in centered groups of six in a wide README, with each row
 sharing the same center line.
