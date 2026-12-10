@@ -1,5 +1,13 @@
 [
   {
+    "slug": "fm127",
+    "name": "FM127",
+    "tagline": "Your desktop infinite\nmusic radio.",
+    "date": "2026/12",
+    "description": "Your desktop infinite music radio.",
+    "url": "https://github.com/xfey/FM127"
+  },
+  {
     "slug": "linkus",
     "name": "LinkUs",
     "tagline": "Let’s do something small\ntogether.",

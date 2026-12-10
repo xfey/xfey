@@ -6,6 +6,8 @@ These PNGs form the clickable app gallery in the profile README.
   a known day precede month-only entries in the same month.
 - `icons/` contains the source logos with their original shadows and transparent
   backgrounds.
+- `icons/fm127-original.png` preserves the supplied FM127 image. Its prepared
+  icon keeps that silhouette on a white rounded surface with a soft shadow.
 - `<slug>.png` and `<slug>-dark.png` contain the light and dark versions of each
   application tile.
 
@@ -13,10 +15,10 @@ Each transparent tile is 402 × 450 px, displayed at 134 × 150 px. It shows onl
 the original logo, a Helvetica Neue Medium name, and the release date beneath
 in Helvetica Neue Regular. Logos fit a 96 px area including their shadows.
 Font files are not included in the repository.
-The LinkUs tile uses Arimo Medium/Regular at the same sizes.
+The FM127 and LinkUs tiles use Arimo Medium/Regular at the same sizes.
 
-All apps are shown, in centered groups of six in a wide README, with each row
-sharing the same center line.
+All apps are shown, in centered groups of five in a wide README, with each row
+sharing the same center line. The current 13 apps form rows of 5, 5, and 3.
 Narrow layouts wrap naturally, with up to two columns at a typical
 phone width. Each app is independently clickable and
 includes descriptive alt text. Additional apps create more rows without hiding
