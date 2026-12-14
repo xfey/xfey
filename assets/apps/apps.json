@@ -1,5 +1,13 @@
 [
   {
+    "slug": "dashuang",
+    "name": "Dashuang",
+    "tagline": "A little arcade\nin your pocket.",
+    "date": "2026/12",
+    "description": "A little arcade in your pocket.",
+    "url": "https://dashuang.wandeer.world/"
+  },
+  {
     "slug": "fm127",
     "name": "FM127",
     "tagline": "Your desktop infinite\nmusic radio.",
