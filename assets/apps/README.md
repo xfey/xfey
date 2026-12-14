@@ -4,8 +4,11 @@ These PNGs form the clickable app gallery in the profile README.
   Dates use `YYYY/MM` or `YYYY/MM/DD` when a day is known. The README generator
   sorts newest first, keeping the existing order for equal dates. Entries with
   a known day precede month-only entries in the same month.
-- `icons/` contains the source logos with their original shadows and transparent
-  backgrounds.
+- The profile and website share the prepared `icons/<slug>.png` files. Each
+  has a 1024 × 1024 px transparent canvas and a single black shadow with a
+  28 px Gaussian blur, 15% opacity and a 9 px downward offset. Flat icons use
+  an 820 px square with 205 px corners. The shadow follows the original case
+  of the 1UP monitor. Youtu-Tip uses a grayscale version of its penguin.
 - `icons/dashuang.svg` is the monochrome gallery version of the game's
   大爽 wordmark, orbit, star and controller. Its PNG is used on the website.
 - `icons/fm127-original.png` preserves the supplied FM127 image. Its prepared
@@ -14,7 +17,7 @@ These PNGs form the clickable app gallery in the profile README.
   application tile.
 
 Each transparent tile is 402 × 450 px, displayed at 134 × 150 px. It shows only
-the original logo, a Helvetica Neue Medium name, and the release date beneath
+the app icon, a Helvetica Neue Medium name, and the release date beneath
 in Helvetica Neue Regular. Logos fit a 96 px area including their shadows.
 Font files are not included in the repository.
 The Dashuang, FM127 and LinkUs tiles use Arimo Medium/Regular at the same sizes.

@@ -2,9 +2,9 @@
   <title id="title">LinkUs app icon — light</title>
   <defs>
     <filter id="shadow" filterUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024" color-interpolation-filters="sRGB">
-      <feGaussianBlur in="SourceAlpha" stdDeviation="56"/>
-      <feOffset dy="8"/>
-      <feComponentTransfer><feFuncA type="linear" slope="0.11"/></feComponentTransfer>
+      <feGaussianBlur in="SourceAlpha" stdDeviation="28"/>
+      <feOffset dy="9"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.15"/></feComponentTransfer>
       <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
