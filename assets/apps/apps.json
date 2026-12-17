@@ -1,5 +1,13 @@
 [
   {
+    "slug": "skydive-skills",
+    "name": "Skydive Skills",
+    "tagline": "CUA skills for\nOpenAI Skydive.",
+    "date": "2026/12",
+    "description": "CUA skills for OpenAI Skydive.",
+    "url": "https://skydive-skills.com/"
+  },
+  {
     "slug": "dashuang",
     "name": "Dashuang",
     "tagline": "A little arcade\nin your pocket.",
